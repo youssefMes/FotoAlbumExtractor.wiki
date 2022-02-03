@@ -1,0 +1,4 @@
+Zur Verbesserung der Gesichterkennung wurden zwei Techniken eingesetzt:
+
+1. Histogram equalisation:  ist eine Methode in der Bildverarbeitung zur Kontrastanpassung unter Verwendung des Histogramms des Bildes.
+2. Multi-Task Cascaded Convolutional Neural Network: Das Netzwerk verwendet eine Kaskadenstruktur mit drei Netzwerken; Zuerst wird das Bild auf verschiedene Größen neu skaliert (Bildpyramide genannt), dann schlägt das erste Modell (Proposal Network oder P-Net) Kandidaten für Gesichtsregionen vor, das zweite Modell (Refine Network oder R-Net) filtert die Begrenzungsrahmen , und das dritte Modell (Output Network oder O-Net) schlägt Gesichtsmarkierungen vor
